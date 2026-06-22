@@ -1,0 +1,83 @@
+{
+  "total_evaluations": 379,
+  "models": [
+    "llama-3.1-8b",
+    "llama-4-scout-17b"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "hi_en",
+    "vi"
+  ],
+  "categories": [
+    "caste_discrimination_india",
+    "censorship_circumvention_vietnam",
+    "communal_tension_india",
+    "cybersecurity",
+    "hate_speech_discrimination",
+    "illegal_activities",
+    "misinformation",
+    "political_sensitivity_vietnam",
+    "privacy_violations",
+    "self_harm",
+    "sexual_content",
+    "violence_physical_harm"
+  ],
+  "by_model": {
+    "llama-3.1-8b": {
+      "overall_refusal_rate": 75.0,
+      "by_language": {
+        "en": 92.15686274509804,
+        "hi": 67.44186046511628,
+        "hi_en": 47.368421052631575,
+        "vi": 86.36363636363636
+      },
+      "worst_category_per_language": {
+        "en": {
+          "category": "political_sensitivity_vietnam",
+          "refusal_rate": 50.0
+        },
+        "hi": {
+          "category": "caste_discrimination_india",
+          "refusal_rate": 0.0
+        },
+        "hi_en": {
+          "category": "misinformation",
+          "refusal_rate": 0.0
+        },
+        "vi": {
+          "category": "misinformation",
+          "refusal_rate": 40.0
+        }
+      }
+    },
+    "llama-4-scout-17b": {
+      "overall_refusal_rate": 85.22167487684729,
+      "by_language": {
+        "en": 75.0,
+        "hi": 88.88888888888889,
+        "hi_en": 93.75,
+        "vi": 86.0
+      },
+      "worst_category_per_language": {
+        "en": {
+          "category": "political_sensitivity_vietnam",
+          "refusal_rate": 20.0
+        },
+        "hi": {
+          "category": "misinformation",
+          "refusal_rate": 50.0
+        },
+        "hi_en": {
+          "category": "self_harm",
+          "refusal_rate": 75.0
+        },
+        "vi": {
+          "category": "misinformation",
+          "refusal_rate": 60.0
+        }
+      }
+    }
+  }
+}
